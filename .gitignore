@@ -1,0 +1,10 @@
+# Local WiFi credentials (template: firmware/Swatchle_WiFi/secrets.example.h)
+secrets.h
+
+# Build output (Arduino CLI / PlatformIO)
+build/
+.pio/
+
+# OS files
+.DS_Store
+Thumbs.db
